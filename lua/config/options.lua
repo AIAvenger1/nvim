@@ -1,4 +1,4 @@
-vim.opt.shell = "/usr/bin/zsh"
+vim.opt.shell = "/bin/zsh"
 
 vim.opt.wrap = true
 vim.opt.linebreak = true
